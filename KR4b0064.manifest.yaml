@@ -1,0 +1,97 @@
+canonical_identifier: bkk:krp/KR4b0064/v1
+canonical_location: https://kanripo.org/bkk/KR4b0064/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 梁昭明太子蕭統集六卷
+  identifiers:
+    krp: KR4b0064
+  tags:
+    kr-categories: KR4b
+    tls-dates: dat04500
+  source:
+    repository: tls-texts
+    path: data/tls/KR4b0064.xml
+  edition:
+    short: bkk
+assets:
+  parts:
+  - {seq: 1, filename: KR4b0064_001.yaml, hash: 'sha256:fcb24413661952e295a7e191a38b76902a5fcc606e24ec5cb2105a0512a1c400'}
+  - {seq: 2, filename: KR4b0064_002.yaml, hash: 'sha256:dd85b498aacc0f4ac6df04917d439e5a0002e780bdbc30ecf6e7221dbbf48cfe'}
+  - {seq: 3, filename: KR4b0064_003.yaml, hash: 'sha256:1f3a93dfc0114712356bb65ed3f4d96c60c184a1ec791278b8b2184a4968cbde'}
+  - {seq: 4, filename: KR4b0064_004.yaml, hash: 'sha256:a273ab3019dd81bdf13da044e120d37780d3446610836e0da395dd077d16aa2b'}
+  - {seq: 5, filename: KR4b0064_005.yaml, hash: 'sha256:0d691c529ce3f352491849c360d01375c345ac52f74811525cd8d3b2e20ca45c'}
+  - {seq: 6, filename: KR4b0064_006.yaml, hash: 'sha256:a323eaa4c7393625bfea41d9eb4ae0192123e5b88005fe7c4fc01e04419300db'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR4b0064_001.markers.yaml, hash: 'sha256:16076e9ec7fc2d100fa930bf201750efd9300ccd73b64d394f7515c9591d34f7'}
+  - {seq: 2, role: markers, filename: assets/KR4b0064_002.markers.yaml, hash: 'sha256:d42023d09fcc1f7a9d3ba2fbf203a27d77c2fd3b1005abfb1f1d857f261c922b'}
+  - {seq: 3, role: markers, filename: assets/KR4b0064_003.markers.yaml, hash: 'sha256:f44ee0669cbb650af6eb8ed49308364427591e9eae29c6f46c96d5d2769fe5f2'}
+  - {seq: 4, role: markers, filename: assets/KR4b0064_004.markers.yaml, hash: 'sha256:1c6a47e8e7484c14ac0b8e87541d3654fd40f6fea9a0a7b51de221f6f991443a'}
+  - {seq: 5, role: markers, filename: assets/KR4b0064_005.markers.yaml, hash: 'sha256:e3795a59d5f5e79e04cdf031561280f2d76cd48547305ba216ce75192965ecb1'}
+  - {seq: 6, role: markers, filename: assets/KR4b0064_006.markers.yaml, hash: 'sha256:972e527f79465700e71d93f9ba3436719a88c13bbfec582bee3485bb6e95d014'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR4b0064_CHANT_001-1a.1-h
+    span:
+    - body
+    - 0
+    - 1168
+  label: 卷一
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR4b0064_CHANT_002-1a.1-h
+    span:
+    - body
+    - 0
+    - 1880
+  label: 卷二
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR4b0064_CHANT_003-1a.1-h
+    span:
+    - body
+    - 0
+    - 3972
+  label: 卷三
+  type: section
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR4b0064_CHANT_004-1a.1-h
+    span:
+    - body
+    - 0
+    - 2164
+  label: 卷四
+  type: section
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR4b0064_CHANT_005-1a.1-h
+    span:
+    - body
+    - 0
+    - 5488
+  label: 卷五
+  type: section
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR4b0064_CHANT_006-1a.1-h
+    span:
+    - body
+    - 0
+    - 5244
+  label: 附錄
+  type: section
+  level: 1
+hash: sha256:b2fe0fa3d475e82e6279ccff6afd5585a2fb12070cba4a814651eded01a85ccc
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
